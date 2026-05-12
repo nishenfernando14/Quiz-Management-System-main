@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|d:\\1.uok uni docs\\5 sem keleni e c s\\becs 31242 - visual programming\\quiz management system\\quizmanagementsystem\\quizmanagementsystem\\addquestionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\addquestionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\quizmanagementsystem\\addquestionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\addquestionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\quizmanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\quizmanagementsystem\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\startform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\quizmanagementsystem\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\quizmanagementsystem\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\quizmanagementsystem\\startform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\startform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|d:\\1.uok uni docs\\5 sem keleni e c s\\becs 31242 - visual programming\\quiz management system\\quizmanagementsystem\\quizmanagementsystem\\ui\\theme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\ui\\theme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\quizmanagementsystem\\ui\\moderndialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192AE9DC-D232-466A-98E8-D0699F2812C5}|QuizManagementSystem\\QuizManagementSystem.csproj|solutionrelative:quizmanagementsystem\\ui\\moderndialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddQuestionForm.Designer.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\AddQuestionForm.Designer.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\AddQuestionForm.Designer.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\AddQuestionForm.Designer.cs",
+              "RelativeToolTip": "QuizManagementSystem\\AddQuestionForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:24:39.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModernDialog.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\UI\\ModernDialog.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\UI\\ModernDialog.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\UI\\ModernDialog.cs",
+              "RelativeToolTip": "QuizManagementSystem\\UI\\ModernDialog.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAIwEcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:36:36.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Theme.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\UI\\Theme.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\UI\\Theme.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\UI\\Theme.cs",
+              "RelativeToolTip": "QuizManagementSystem\\UI\\Theme.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwCwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:36:24.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StartForm.Designer.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\StartForm.Designer.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\StartForm.Designer.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\StartForm.Designer.cs",
+              "RelativeToolTip": "QuizManagementSystem\\StartForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:46:12.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddQuestionForm.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\AddQuestionForm.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\AddQuestionForm.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\AddQuestionForm.cs",
+              "RelativeToolTip": "QuizManagementSystem\\AddQuestionForm.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwD0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:37:55.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDashboard.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\UserDashboard.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\UserDashboard.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\UserDashboard.cs",
+              "RelativeToolTip": "QuizManagementSystem\\UserDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:37:35.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\AdminDashboard.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\AdminDashboard.cs",
+              "RelativeToolTip": "QuizManagementSystem\\AdminDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:37:21.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StartForm.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\StartForm.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\StartForm.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\StartForm.cs",
+              "RelativeToolTip": "QuizManagementSystem\\StartForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:37:07.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\LoginForm.cs",
+              "RelativeDocumentMoniker": "QuizManagementSystem\\LoginForm.cs",
+              "ToolTip": "D:\\1.UOK Uni docs\\5 sem keleni E C S\\BECS 31242 - Visual Programming\\Quiz Management System\\QuizManagementSystem\\QuizManagementSystem\\LoginForm.cs",
+              "RelativeToolTip": "QuizManagementSystem\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:36:52.246Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

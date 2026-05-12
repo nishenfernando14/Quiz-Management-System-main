@@ -1,0 +1,105 @@
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.AssemblyReference.cache
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AddQuestionForm.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AdminDashboard.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.LoginForm.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.Properties.Resources.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.UserDashboard.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.GenerateResource.cache
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.CoreCompileInputs.cache
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.QuizForm.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe.config
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.pdb
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewResults.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizMana.E6BAB920.Up2Date
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.exe
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.pdb
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.dll
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.xml
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewUsersForm.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.StartForm.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ManageSubjectsForm.resources
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Design.dll
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.dll
+E:\VisualStudioProjects\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Fonts.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe.config
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.pdb
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Design.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Fonts.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.xml
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.AssemblyReference.cache
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.exe.config
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AddQuestionForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AdminDashboard.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.LoginForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ManageSubjectsForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.Properties.Resources.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.QuizForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.StartForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.UserDashboard.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewResults.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewUsersForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.GenerateResource.cache
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.CoreCompileInputs.cache
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizMana.E6BAB920.Up2Date
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.exe
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Project\Group_08_Full_Project\Group_NO_08_Project\Group Project\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.pdb
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe.config
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.pdb
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Design.dll
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.dll
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Fonts.dll
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.dll
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.xml
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.AssemblyReference.cache
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.exe.config
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AddQuestionForm.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AdminDashboard.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.LoginForm.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ManageSubjectsForm.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.Properties.Resources.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.QuizForm.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.StartForm.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.UserDashboard.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewResults.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewUsersForm.resources
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.GenerateResource.cache
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.CoreCompileInputs.cache
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizMana.E6BAB920.Up2Date
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.exe
+E:\test vs22\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.pdb
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe.config
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.exe
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\QuizManagementSystem.pdb
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Design.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\MetroFramework.Fonts.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.dll
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\bin\Debug\System.Data.SqlClient.xml
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.AssemblyReference.cache
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.exe.config
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AddQuestionForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.AdminDashboard.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.LoginForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ManageSubjectsForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.Properties.Resources.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.QuizForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.StartForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.UserDashboard.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewResults.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.ViewUsersForm.resources
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.GenerateResource.cache
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.csproj.CoreCompileInputs.cache
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizMana.E6BAB920.Up2Date
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.exe
+D:\1.UOK Uni docs\5 sem keleni E C S\BECS 31242 - Visual Programming\Quiz Management System\QuizManagementSystem\QuizManagementSystem\obj\Debug\QuizManagementSystem.pdb

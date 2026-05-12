@@ -1,0 +1,42 @@
+-- A.1: Create database
+CREATE DATABASE Quiz_Management_System;
+GO
+USE Quiz_Management_System;
+
+-- A.2: Create tables
+CREATE TABLE Users (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Username NVARCHAR(50) NOT NULL,
+    Password NVARCHAR(50) NOT NULL,
+    IsAdmin BIT NOT NULL DEFAULT 0
+);
+
+CREATE TABLE Subjects (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Name NVARCHAR(100) NOT NULL
+);
+
+CREATE TABLE Questions (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    SubjectId INT NOT NULL,
+    QuestionText NVARCHAR(MAX) NOT NULL,
+    OptionA NVARCHAR(100),
+    OptionB NVARCHAR(100),
+    OptionC NVARCHAR(100),
+    OptionD NVARCHAR(100),
+    CorrectOption CHAR(1) NOT NULL,
+    CONSTRAINT FK_Questions_Subject FOREIGN KEY (SubjectId)
+        REFERENCES Subjects(Id) ON DELETE CASCADE
+);
+
+CREATE TABLE QuizResults (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    UserId INT NOT NULL,
+    SubjectId INT NOT NULL,
+    Score INT,
+    TakenOn DATETIME DEFAULT GETDATE(),
+    CONSTRAINT FK_QuizResults_User FOREIGN KEY (UserId)
+        REFERENCES Users(Id),
+    CONSTRAINT FK_QuizResults_Subject FOREIGN KEY (SubjectId)
+        REFERENCES Subjects(Id) ON DELETE CASCADE
+);
